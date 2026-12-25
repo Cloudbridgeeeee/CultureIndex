@@ -1,0 +1,16 @@
+{
+  "name": "CultureIndex",
+  "short_name": "CultureIndex",
+  "description": "Fermentation process intelligence that combines sensor histories, lab measurements and operator notes to predict batch deviations early and suggest where to investigate first, so breweries, food producers and biotech teams make more consistent batches and keep operator know-how on record.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
